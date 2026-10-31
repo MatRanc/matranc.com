@@ -1,8 +1,12 @@
+:root {
+  color-scheme: light dark;
+}
+
 body {
   margin: 0;
   padding: 72px 16px 48px;
-  background: #fff;
-  color: #111;
+  background: light-dark(#fff, #1e1e1e);
+  color: light-dark(#111, #ccc);
   font: 16px/1.5 system-ui, sans-serif;
   text-align: center;
 }
